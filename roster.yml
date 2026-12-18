@@ -4,7 +4,4 @@
 #     enrolled: 2026-12-17
 #     status: active
 format_version: 1
-learners:
-  - github_id: 370196817
-    enrolled: 2026-12-18
-    status: active
+learners: []
