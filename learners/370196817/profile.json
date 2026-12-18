@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "github_id": 370196817,
+  "login_alias": "taeyang-sun-leee",
+  "created_at": "2026-12-18T04:50:11Z",
+  "consent": {
+    "version": "2026-12-a",
+    "at": "2026-12-18T04:50:11Z",
+    "items": [
+      "card_id",
+      "rating",
+      "timestamp",
+      "duration",
+      "sched_state",
+      "device_id",
+      "utc_offset",
+      "app_version",
+      "deck_version"
+    ]
+  },
+  "sync": {
+    "enabled": true,
+    "epoch": 1,
+    "at": "2026-12-18T04:50:11Z"
+  },
+  "enrolled_decks": [],
+  "rev": 1,
+  "updated_at": "2026-12-18T04:50:11Z"
+}
